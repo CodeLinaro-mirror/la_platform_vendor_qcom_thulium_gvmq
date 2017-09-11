@@ -8,7 +8,7 @@ else
 DEVICE_PACKAGE_OVERLAYS := device/qcom/msm8996_gvmq/overlay
 endif
 
-TARGET_ENABLE_QC_AV_ENHANCEMENTS := false
+TARGET_ENABLE_QC_AV_ENHANCEMENTS := true
 
 # Default vendor configuration.
 ifeq ($(ENABLE_VENDOR_IMAGE),)
