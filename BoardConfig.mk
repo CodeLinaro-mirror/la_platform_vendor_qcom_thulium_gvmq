@@ -73,15 +73,15 @@ endif
 
 ifeq ($(ENABLE_AB), true)
   ifeq ($(ENABLE_VENDOR_IMAGE),true)
-    TARGET_RECOVERY_FSTAB := device/qcom/msm8996/recovery_AB_split_variant.fstab
+    TARGET_RECOVERY_FSTAB := device/qcom/msm8996_gvmq/recovery_AB_split_variant.fstab
   else
-    TARGET_RECOVERY_FSTAB := device/qcom/msm8996/recovery_AB_non-split_variant.fstab
+    TARGET_RECOVERY_FSTAB := device/qcom/msm8996_gvmq/recovery_AB_non-split_variant.fstab
   endif
 else
   ifeq ($(ENABLE_VENDOR_IMAGE),true)
-    TARGET_RECOVERY_FSTAB := device/qcom/msm8996/recovery_non-AB_split_variant.fstab
+    TARGET_RECOVERY_FSTAB := device/qcom/msm8996_gvmq/recovery_non-AB_split_variant.fstab
   else
-    TARGET_RECOVERY_FSTAB := device/qcom/msm8996/recovery_non-AB_non-split_variant.fstab
+    TARGET_RECOVERY_FSTAB := device/qcom/msm8996_gvmq/recovery_non-AB_non-split_variant.fstab
   endif
 endif
 
