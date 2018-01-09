@@ -3,9 +3,10 @@
 # Product-specific compile-time definitions
 #
 
-TARGET_BOARD_PLATFORM := msm8996_gvmq
-TARGET_BOOTLOADER_BOARD_NAME := msm8996_gvmq
+TARGET_BOARD_PLATFORM := msm8996
+TARGET_BOOTLOADER_BOARD_NAME := msm8996
 TARGET_BOARD_TYPE := auto
+TARGET_BOARD_SUFFIX := _gvmq
 
 TARGET_ARCH := arm64
 TARGET_ARCH_VARIANT := armv8-a
@@ -73,15 +74,15 @@ endif
 
 ifeq ($(ENABLE_AB), true)
   ifeq ($(ENABLE_VENDOR_IMAGE),true)
-    TARGET_RECOVERY_FSTAB := device/qcom/msm8996/recovery_AB_split_variant.fstab
+    TARGET_RECOVERY_FSTAB := device/qcom/msm8996_gvmq/recovery_AB_split_variant.fstab
   else
-    TARGET_RECOVERY_FSTAB := device/qcom/msm8996/recovery_AB_non-split_variant.fstab
+    TARGET_RECOVERY_FSTAB := device/qcom/msm8996_gvmq/recovery_AB_non-split_variant.fstab
   endif
 else
   ifeq ($(ENABLE_VENDOR_IMAGE),true)
-    TARGET_RECOVERY_FSTAB := device/qcom/msm8996/recovery_non-AB_split_variant.fstab
+    TARGET_RECOVERY_FSTAB := device/qcom/msm8996_gvmq/recovery_non-AB_split_variant.fstab
   else
-    TARGET_RECOVERY_FSTAB := device/qcom/msm8996/recovery_non-AB_non-split_variant.fstab
+    TARGET_RECOVERY_FSTAB := device/qcom/msm8996_gvmq/recovery_non-AB_non-split_variant.fstab
   endif
 endif
 
@@ -171,7 +172,7 @@ endif
 USE_SENSOR_MULTI_HAL := true
 
 #Enable early mount support for mmc/ufs
-EARLY_MOUNT_SUPPORT := true
+EARLY_MOUNT_SUPPORT := false
 
 # Enable build with MSM kernel
 TARGET_COMPILE_WITH_MSM_KERNEL := true
