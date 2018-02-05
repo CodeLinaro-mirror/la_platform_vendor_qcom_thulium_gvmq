@@ -261,6 +261,11 @@ service thermal-engine /system/vendor/bin/thermal-engine
 #   user media
 #   group media
 
+service amfsservice /system/vendor/bin/amfsservice
+   class main
+   user system
+   group system
+
 service audiod /system/vendor/bin/audiod
    class late_start
    user system
