@@ -1,13 +1,13 @@
+TARGET_BOARD_AUTO := true
 TARGET_USES_AOSP := true
 TARGET_USES_AOSP_FOR_AUDIO := true
 TARGET_USES_QCOM_BSP := false
 
 ifeq ($(TARGET_USES_AOSP),true)
 TARGET_DISABLE_DASH := true
-else
-DEVICE_PACKAGE_OVERLAYS := device/qcom/msm8996_gvmq/overlay
 endif
 
+DEVICE_PACKAGE_OVERLAYS := device/qcom/msm8996_gvmq/overlay
 TARGET_ENABLE_QC_AV_ENHANCEMENTS := true
 
 # Default vendor configuration.
@@ -275,7 +275,7 @@ PRODUCT_PACKAGES += \
 
 # Add the overlay path
 #PRODUCT_PACKAGE_OVERLAYS := $(QCPATH)/qrdplus/Extension/res \
-        $(PRODUCT_PACKAGE_OVERLAYS)
+#        $(PRODUCT_PACKAGE_OVERLAYS)
 
 # Enable logdumpd service only for non-perf bootimage
 ifeq ($(findstring perf,$(KERNEL_DEFCONFIG)),)
