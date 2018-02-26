@@ -94,8 +94,10 @@ PRODUCT_BOOT_JARS += telephony-ext
 
 PRODUCT_PACKAGES += telephony-ext
 
-ifneq ($(strip $(QCPATH)),)
-PRODUCT_BOOT_JARS += oem-services
+ifneq ($(ENABLE_HYP),true)
+   ifneq ($(strip $(QCPATH)),)
+     PRODUCT_BOOT_JARS += oem-services
+   endif
 endif
 
 ifeq ($(strip $(BOARD_HAVE_QCOM_FM)),true)
