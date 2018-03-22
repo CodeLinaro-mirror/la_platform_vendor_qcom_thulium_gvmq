@@ -94,12 +94,7 @@ persist.service.bt.a2dp.sink=true
 
 persist.service.bt.hfp.client=true
 
-#system prop for wipower support
-ro.bluetooth.wipower=true
-
-#Set this true as ROME which is programmed
-#as embedded wipower mode by deafult
-ro.bluetooth.emb_wp_mode=true
+persist.service.bt.avrcp.controller=true
 
 #
 #snapdragon value add features
