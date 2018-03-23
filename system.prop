@@ -90,6 +90,9 @@ persist.fuse_sdcard=true
 
 #system prop for Bluetooth SOC type
 qcom.bluetooth.soc=rome
+
+persist.service.bdroid.sibs=false
+
 persist.service.bt.a2dp.sink=true
 
 persist.service.bt.hfp.client=true
