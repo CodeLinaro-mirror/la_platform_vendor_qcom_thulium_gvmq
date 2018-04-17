@@ -99,6 +99,9 @@ persist.service.bt.hfp.client=true
 
 persist.service.bt.avrcp.controller=true
 
+# clock CLOCK_BOOTTIME_ALARM is not supported in GVMQ
+persist.bt.clock_boottime_alarm=false
+
 #
 #snapdragon value add features
 #
