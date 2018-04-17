@@ -74,7 +74,7 @@ persist.data.mode=concurrent
 persist.timed.enable=true
 
 # system property for maximum number of HFP client connections
-# bt.max.hfpclient.connections=1
+bt.max.hfpclient.connections=1
 
 # System property for cabl
 ro.qualcomm.cabl=2

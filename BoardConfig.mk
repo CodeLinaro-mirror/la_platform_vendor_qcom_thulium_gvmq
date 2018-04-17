@@ -42,10 +42,9 @@ USE_CLANG_PLATFORM_BUILD := true
 
 -include $(QCPATH)/common/msm8996_gvmq/BoardConfigVendor.mk
 
-# TODO: Disabled BT for HYP
 # Some framework code requires this to enable BT
-#BOARD_HAVE_BLUETOOTH := true
-#BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := device/qcom/common
+BOARD_HAVE_BLUETOOTH := true
+BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := device/qcom/common
 
 USE_OPENGL_RENDERER := true
 BOARD_USE_LEGACY_UI := true
