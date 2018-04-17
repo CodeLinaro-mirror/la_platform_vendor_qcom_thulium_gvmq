@@ -11,3 +11,4 @@
  /dev/block/vdd /persist ext4 rw defaults
  /dev/block/vdh /bt_firmware vfat ro defaults
  /dev/block/vde /cache ext4 rw defaults
+ /dev/block/vdf /firmware vfat rw defaults
