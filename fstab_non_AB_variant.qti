@@ -12,5 +12,3 @@
  /dev/block/vdh /bt_firmware vfat ro defaults
  /dev/block/vde /cache ext4 rw defaults
  /dev/block/vdf /firmware vfat rw defaults
- /devices/*/xhci-hcd.*.auto/usb*         auto              auto    defaults
-                   voldmanaged=usb:auto,encryptable=userdata
