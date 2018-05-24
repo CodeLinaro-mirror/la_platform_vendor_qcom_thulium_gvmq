@@ -55,6 +55,10 @@ on fs
 on init
     write /sys/module/qpnp_rtc/parameters/poweron_alarm 1
 
+on post-fs
+    start qseecomd
+    exec - system system -- /vendor/bin/init.qti.qseecomd.sh
+
 on post-fs-data
     mkdir /data/tombstones 0771 system system
     mkdir /tombstones/modem 0771 system system
@@ -196,10 +200,10 @@ service mdm_helper /system/bin/mdm_helper
 #on property:sys.boot_completed=1
 #    start qrngp
 
-# service qseecomd /vendor/bin/qseecomd
-#   class core
-#   user root
-#   group root
+service qseecomd /vendor/bin/qseecomd
+   class core
+   user root
+   group root
 
 service gamed /system/vendor/bin/gamed
    class main
