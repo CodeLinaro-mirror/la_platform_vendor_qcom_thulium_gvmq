@@ -317,10 +317,7 @@ PRODUCT_PACKAGES += android.hardware.light@2.0-impl
 
 #set KMGK_USE_QTI_SERVICE to true to enable QTI KEYMASTER and GATEKEEPER HIDLs
 ifeq ($(ENABLE_VENDOR_IMAGE), true)
-    #Remove this condition once HW keymaster is enabled for LA GVM
-    ifneq ($(ENABLE_HYP),true) #enable KM and GK only if ENABLE_HYP is not defined
-       KMGK_USE_QTI_SERVICE := true
-    endif
+    KMGK_USE_QTI_SERVICE := true
 endif
 
 #Enable AOSP KEYMASTER and GATEKEEPER HIDLs
