@@ -127,6 +127,14 @@ service qcamerasvr /system/vendor/bin/mm-qcamera-daemon
     user camera
     group camera system inet input graphics
 
+service gvmlpmsvc /system/vendor/bin/gvmlpmsvc
+    user root
+    group root
+    disabled
+
+on property:sys.boot_completed=1
+    start gvmlpmsvc
+
 #TODO: Disabled for Hypervisor.
 #fingerprint service
 # service fingerprintd /system/vendor/bin/fingerprintd
