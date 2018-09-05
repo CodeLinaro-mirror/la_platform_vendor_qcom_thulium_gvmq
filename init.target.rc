@@ -1,4 +1,4 @@
-# Copyright (c) 2013-2017, The Linux Foundation. All rights reserved.
+# Copyright (c) 2013-2018, The Linux Foundation. All rights reserved.
 #
 # Redistribution and use in source and binary forms, with or without
 # modification, are permitted provided that the following conditions are
@@ -28,6 +28,7 @@
 #
 
 on early-init
+    start hyp_dvr_be
     mkdir /firmware 0771 system system
     mkdir /bt_firmware 0771 system system
     symlink /data/tombstones /tombstones
@@ -271,6 +272,11 @@ service thermal-engine /system/vendor/bin/thermal-engine
 #   class main
 #   user media
 #   group media
+
+service hyp_dvr_be /system/vendor/bin/hyp_dvr_be
+   class main
+   user root
+   group system media
 
 service amfsservice /system/vendor/bin/amfsservice
    class main
