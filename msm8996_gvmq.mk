@@ -346,3 +346,5 @@ PRODUCT_PACKAGES += update_engine \
 #Boot control HAL test app
 PRODUCT_PACKAGES_DEBUG += bootctl
 endif
+
+PRODUCT_PACKAGES += gvmlpmsvc
