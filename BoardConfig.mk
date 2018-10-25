@@ -3,16 +3,20 @@
 # Product-specific compile-time definitions
 #
 
-TARGET_BOARD_PLATFORM := msm8996_gvmq
-TARGET_BOOTLOADER_BOARD_NAME := msm8996_gvmq
+TARGET_BOARD_PLATFORM := msm8996
+TARGET_BOOTLOADER_BOARD_NAME := msm8996
 TARGET_BOARD_TYPE := auto
+TARGET_BOARD_SUFFIX := _gvmq
+TARGET_BOARD_GUEST := true
 
 TARGET_ARCH := arm64
 TARGET_ARCH_VARIANT := armv8-a
 TARGET_CPU_ABI := arm64-v8a
 TARGET_CPU_ABI2 :=
-#TARGET_CPU_VARIANT := kryo
-TARGET_CPU_VARIANT := generic
+TARGET_CPU_VARIANT := kryo
+#TARGET_CPU_VARIANT := generic
+
+TARGET_EXCLUDES_DISPLAY_PP := true
 
 TARGET_2ND_ARCH := arm
 TARGET_2ND_ARCH_VARIANT := armv7-a-neon
@@ -24,7 +28,7 @@ else
 TARGET_2ND_CPU_VARIANT := cortex-a9
 endif
 
-TARGET_NO_BOOTLOADER := false
+TARGET_NO_BOOTLOADER := true
 TARGET_NO_KERNEL := false
 BOOTLOADER_GCC_VERSION := arm-eabi-4.8
 BOOTLOADER_PLATFORM := msm8996 # use msm8996 LK configuration
@@ -37,14 +41,11 @@ QTI_S3D := true # Enable S3D GPU compostion
 BOARD_USES_GENERIC_AUDIO := true
 USE_CAMERA_STUB := true
 
-USE_CLANG_PLATFORM_BUILD := true
-
 -include $(QCPATH)/common/msm8996_gvmq/BoardConfigVendor.mk
 
-# TODO: Disabled BT for HYP
 # Some framework code requires this to enable BT
-#BOARD_HAVE_BLUETOOTH := true
-#BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := device/qcom/common
+BOARD_HAVE_BLUETOOTH := true
+BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := device/qcom/common
 
 USE_OPENGL_RENDERER := true
 BOARD_USE_LEGACY_UI := true
@@ -73,15 +74,15 @@ endif
 
 ifeq ($(ENABLE_AB), true)
   ifeq ($(ENABLE_VENDOR_IMAGE),true)
-    TARGET_RECOVERY_FSTAB := device/qcom/msm8996/recovery_AB_split_variant.fstab
+    TARGET_RECOVERY_FSTAB := device/qcom/msm8996_gvmq/recovery_AB_split_variant.fstab
   else
-    TARGET_RECOVERY_FSTAB := device/qcom/msm8996/recovery_AB_non-split_variant.fstab
+    TARGET_RECOVERY_FSTAB := device/qcom/msm8996_gvmq/recovery_AB_non-split_variant.fstab
   endif
 else
   ifeq ($(ENABLE_VENDOR_IMAGE),true)
-    TARGET_RECOVERY_FSTAB := device/qcom/msm8996/recovery_non-AB_split_variant.fstab
+    TARGET_RECOVERY_FSTAB := device/qcom/msm8996_gvmq/recovery_non-AB_split_variant.fstab
   else
-    TARGET_RECOVERY_FSTAB := device/qcom/msm8996/recovery_non-AB_non-split_variant.fstab
+    TARGET_RECOVERY_FSTAB := device/qcom/msm8996_gvmq/recovery_non-AB_non-split_variant.fstab
   endif
 endif
 
@@ -113,9 +114,9 @@ endif
 
 ifeq ($(BOARD_KERNEL_CMDLINE),)
 ifeq ($(TARGET_KERNEL_VERSION),4.4)
-    BOARD_KERNEL_CMDLINE += console=ttyMSM0,115200,n8 androidboot.console=ttyMSM0
+    BOARD_KERNEL_CMDLINE += console=ttyMSM0,115200,n8 androidboot.console=ttyMSM0 androidboot.selinux=permissive
 else
-    BOARD_KERNEL_CMDLINE += console=ttyHSL0,115200,n8 androidboot.console=ttyHSL0
+    BOARD_KERNEL_CMDLINE += console=ttyHSL0,115200,n8 androidboot.console=ttyHSL0 androidboot.selinux=permissive
 endif
 
 BOARD_KERNEL_CMDLINE += androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x237 ehci-hcd.park=3 lpm_levels.sleep_disabled=1 cma=16M@0-0xffffffff androidboot.selinux=permissive
@@ -133,7 +134,7 @@ BOARD_RAMDISK_OFFSET     := 0x02200000
 TARGET_KERNEL_ARCH := arm64
 TARGET_KERNEL_HEADER_ARCH := arm64
 TARGET_KERNEL_CROSS_COMPILE_PREFIX := aarch64-linux-android-
-TARGET_USES_UNCOMPRESSED_KERNEL := true
+TARGET_USES_UNCOMPRESSED_KERNEL := false
 
 MAX_EGL_CACHE_KEY_SIZE := 12*1024
 MAX_EGL_CACHE_SIZE := 2048*1024
@@ -171,7 +172,7 @@ endif
 USE_SENSOR_MULTI_HAL := true
 
 #Enable early mount support for mmc/ufs
-EARLY_MOUNT_SUPPORT := true
+EARLY_MOUNT_SUPPORT := false
 
 # Enable build with MSM kernel
 TARGET_COMPILE_WITH_MSM_KERNEL := true
