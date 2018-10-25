@@ -136,6 +136,14 @@ service gvmlpmsvc /system/vendor/bin/gvmlpmsvc
 on property:sys.boot_completed=1
     start gvmlpmsvc
 
+service carpowerd /system/vendor/bin/car_power_daemon
+    user root
+    group root system inet
+    disabled
+
+on property:sys.boot_completed=1
+    start carpowerd
+
 #TODO: Disabled for Hypervisor.
 #fingerprint service
 # service fingerprintd /system/vendor/bin/fingerprintd

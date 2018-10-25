@@ -348,3 +348,4 @@ PRODUCT_PACKAGES_DEBUG += bootctl
 endif
 
 PRODUCT_PACKAGES += gvmlpmsvc
+PRODUCT_PACKAGES += car_power_daemon
