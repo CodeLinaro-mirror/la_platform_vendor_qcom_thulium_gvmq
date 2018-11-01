@@ -101,6 +101,9 @@ ro.bluetooth.wipower=true
 #as embedded wipower mode by deafult
 ro.bluetooth.emb_wp_mode=true
 
+# clock CLOCK_BOOTTIME_ALARM is not supported in GVMQ
+persist.bt.clock_boottime_alarm=false
+
 #
 #snapdragon value add features
 #
