@@ -24,7 +24,7 @@ ENABLE_AB ?= false
 # Enable HYP
 ENABLE_HYP ?= true
 
-DISABLE_BT_FTM ?= true
+
 TARGET_NO_WFD ?= true
 TARGET_NO_QC_PARSER ?= true
 
@@ -240,6 +240,10 @@ PRODUCT_COPY_FILES += \
 #PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.vr.high_performance.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.vr.high_performance.xml
 
+# FBE support
+#PRODUCT_COPY_FILES += \
+    device/qcom/msm8996_gvmq/init.qti.qseecomd.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.qti.qseecomd.sh
+
 # MSM IRQ Balancer configuration file
 PRODUCT_COPY_FILES += \
     device/qcom/msm8996_gvmq/msm_irqbalance.conf:$(TARGET_COPY_OUT_VENDOR)/etc/msm_irqbalance.conf
@@ -319,9 +323,9 @@ PRODUCT_PACKAGES += android.hardware.light@2.0-impl
 #set KMGK_USE_QTI_SERVICE to true to enable QTI KEYMASTER and GATEKEEPER HIDLs
 ifeq ($(ENABLE_VENDOR_IMAGE), true)
     #Remove this condition once HW keymaster is enabled for LA GVM
-    #ifneq ($(ENABLE_HYP),true) #enable KM and GK only if ENABLE_HYP is not defined
+    ifneq ($(ENABLE_HYP),true) #enable KM and GK only if ENABLE_HYP is not defined
        KMGK_USE_QTI_SERVICE := true
-    #endif
+    endif
 endif
 
 #Enable AOSP KEYMASTER and GATEKEEPER HIDLs
