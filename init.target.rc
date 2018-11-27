@@ -119,8 +119,8 @@ on boot
 
 #TODO: Disabled WLAN for Hypervisor, will be enabled once virtual is ready
 #Load WLAN driver
-   # insmod /vendor/lib/modules/qca_cld/qca_cld_wlan.ko
-   # setprop wlan.driver.status "ok"
+   insmod /vendor/lib/modules/qca_cld3/qca_cld3_wlan.ko
+   setprop wlan.driver.status "ok"
 
 #start camera server as daemon
 service qcamerasvr /system/vendor/bin/mm-qcamera-daemon
