@@ -38,6 +38,24 @@ gvmip=`/system/bin/cat /proc/cmdline | /system/bin/sed -e 's/^.*gvmip=//' -e 's/
 /system/bin/ifconfig eth0 up
 /system/bin/ip rule add from all lookup main
 
+if [ -d /sys/class/net/eth0 ]; then
+	msb=`ifconfig eth0 | grep "inet6" | cut -f2 -d :`
+	lsb=`ifconfig eth0 | grep "inet6" | cut -f4 -d :`
+	echo "trying to set the serialno for adb in guest $msb$lsb"
+	serialnumber=$msb$lsb
+	echo $serialnumber > /config/usb_gadget/g1/strings/0x409/serialnumber
+	else
+		echo "sys/class/net/eth0 not present";
+fi
+
+serialnumber=`cat /config/usb_gadget/g1/strings/0x409/serialnumber` 2> /dev/null
+if [ "$serialnumber" == "" ]; then
+	serialno=1234567
+	echo $serialno > /config/usb_gadget/g1/strings/0x409/serialnumber
+fi
+stop adbd
+start adbd
+
 dir0=/data/usf
 pcm_ind_file=$dir0/pcm_inds.txt
 pcm_file=/proc/asound/pcm
