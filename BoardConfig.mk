@@ -200,3 +200,7 @@ HAVE_SYNAPTICS_DSX_FW_UPGRADE := true
 
 BOARD_HAL_STATIC_LIBRARIES := libhealthd.msm
 
+#Disable Telephony
+ifeq ($(TARGET_BOARD_AUTO),true)
+TARGET_NO_TELEPHONY := true
+endif
