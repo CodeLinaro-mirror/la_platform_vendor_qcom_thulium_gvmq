@@ -61,6 +61,8 @@ endif  #TARGET_ENABLE_QC_AV_ENHANCEMENTS
 PRODUCT_COPY_FILES += device/qcom/msm8996_gvmq/whitelistedapps.xml:system/etc/whitelistedapps.xml \
                       device/qcom/msm8996_gvmq/gamedwhitelist.xml:system/etc/gamedwhitelist.xml
 
+USE_CAMERA_V4L2_HAL := true
+
 # Power
 PRODUCT_PACKAGES += \
     android.hardware.power@1.0-service \
@@ -248,11 +250,14 @@ PRODUCT_PROPERTY_OVERRIDES += \
     android.car.drawer.unlimited=true \
     com.android.car.radio.demo=true \
     com.android.car.radio.demo.dual=true
+
+PRODUCT_PROPERTY_OVERRIDES += ro.hardware.camera=v4l2
 # List of AAPT configurations
 PRODUCT_AAPT_CONFIG += xlarge large
 
 # default hal to make VNS work
 PRODUCT_PACKAGES += vehicle.default
+PRODUCT_PACKAGES += ais.camera.v4l2
 # Powerhint configuration file
 PRODUCT_COPY_FILES += \
 device/qcom/msm8996_gvmq/powerhint.xml:system/etc/powerhint.xml
