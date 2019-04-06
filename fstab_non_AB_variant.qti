@@ -12,5 +12,6 @@
  /dev/block/vdh /bt_firmware vfat ro,context=u:object_r:bt_firmware_file:s0 defaults
  /dev/block/vde /cache ext4 rw defaults
  /dev/block/vdf /firmware vfat ro,context=u:object_r:firmware_file:s0 defaults
+ /dev/block/vdi /misc emmc defaults defaults
  /devices/*/xhci-hcd.*.auto/usb*         auto              auto    defaults                                            voldmanaged=usb:auto,encryptable=userdata
  /devices/soc/74a4900.sdhci/mmc_host*    /storage/sdcard1         vfat    nosuid,nodev                                        wait,voldmanaged=sdcard1:auto,encryptable=footer
