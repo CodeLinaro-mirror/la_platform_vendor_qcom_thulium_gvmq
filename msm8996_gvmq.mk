@@ -61,7 +61,7 @@ endif  #TARGET_ENABLE_QC_AV_ENHANCEMENTS
 PRODUCT_COPY_FILES += device/qcom/msm8996_gvmq/whitelistedapps.xml:system/etc/whitelistedapps.xml \
                       device/qcom/msm8996_gvmq/gamedwhitelist.xml:system/etc/gamedwhitelist.xml
 
-USE_CAMERA_V4L2_HAL := true
+USE_CAMERA_V4L2_AUTO_HAL := true
 
 # Power
 PRODUCT_PACKAGES += \
@@ -257,7 +257,7 @@ PRODUCT_AAPT_CONFIG += xlarge large
 
 # default hal to make VNS work
 PRODUCT_PACKAGES += vehicle.default
-PRODUCT_PACKAGES += ais.camera.v4l2
+PRODUCT_PACKAGES += camera.v4l2
 # Powerhint configuration file
 PRODUCT_COPY_FILES += \
 device/qcom/msm8996_gvmq/powerhint.xml:system/etc/powerhint.xml
