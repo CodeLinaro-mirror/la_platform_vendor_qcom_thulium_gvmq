@@ -354,3 +354,25 @@ endif
 
 PRODUCT_PACKAGES += gvmlpmsvc
 PRODUCT_PACKAGES += car_power_daemon
+
+#Telephony apps
+PRODUCT_PACKAGES += \
+    Telecom \
+    TelephonyProvider \
+    TeleService \
+    Bluetooth \
+    BluetoothMidiService \
+    Contacts
+
+# Additional settings used in all AOSP builds
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.config.ringtone=Ring_Synth_04.ogg \
+    ro.config.notification_sound=pixiedust.ogg
+# Get some sounds
+$(call inherit-product-if-exists, frameworks/base/data/sounds/AllAudio.mk)
+
+# Bluetooth:
+#   audio.a2dp.default is a system module. Generic system image includes
+#   audio.a2dp.default to support A2DP if board has the capability.
+PRODUCT_PACKAGES += \
+     audio.a2dp.default
