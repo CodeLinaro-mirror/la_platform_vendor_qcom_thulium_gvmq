@@ -116,10 +116,6 @@ on property:sys.boot_completed=1
 on property:init.svc.surfaceflinger=running
     write /sys/kernel/debug/bootkpi/kpi_values "M - USER SurfaceFlinger Start"
 
-on property:sys.boot_completed=1
-#start AIS server as daemon
-start ais_server
-
 on boot
     start rmt_storage
     start rfs_access
