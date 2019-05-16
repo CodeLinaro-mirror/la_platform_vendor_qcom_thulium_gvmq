@@ -70,72 +70,73 @@ limitations under the License.
     </Encoders>
     <Decoders>
         <MediaCodec name="OMX.qcom.video.decoder.avc" type="video/avc" update="true">
-            <Limit name="measured-frame-rate-320x240" range="221-221" />
-            <Limit name="measured-frame-rate-720x480" range="156-156" />
-            <Limit name="measured-frame-rate-1280x720" range="111-111" />
-            <Limit name="measured-frame-rate-1920x1088" range="71-71" />
+            <Limit name="measured-frame-rate-320x240" range="241-370" />
+            <Limit name="measured-frame-rate-720x480" range="242-337" />
+            <Limit name="measured-frame-rate-1280x720" range="242-333" />
+            <Limit name="measured-frame-rate-1920x1088" range="194-234" />
         </MediaCodec>
             <MediaCodec name="OMX.qcom.video.decoder.hevc" type="video/hevc" update="true">
-            <Limit name="measured-frame-rate-352x288" range="222-222" />
-            <Limit name="measured-frame-rate-720x480" range="165-165" />
-            <Limit name="measured-frame-rate-1280x720" range="88-88" />
-            <Limit name="measured-frame-rate-1920x1080" range="56-56" />
-            <Limit name="measured-frame-rate-3840x2160" range="12-12" />
+            <Limit name="measured-frame-rate-352x288" range="278-402" />
+            <Limit name="measured-frame-rate-640x360" range="253-303" />
+            <Limit name="measured-frame-rate-720x480" range="271-357" />
+            <Limit name="measured-frame-rate-1280x720" range="262-348" />
+            <Limit name="measured-frame-rate-1920x1080" range="235-258" />
+            <Limit name="measured-frame-rate-3840x2160" range="68-69" />
         </MediaCodec>
         <MediaCodec name="OMX.qcom.video.decoder.h263" type="video/3gpp" update="true">
-            <Limit name="measured-frame-rate-176x144" range="356-356" />
-            <Limit name="measured-frame-rate-352x288" range="292-292" />
+            <Limit name="measured-frame-rate-176x144" range="199-202" />
+            <Limit name="measured-frame-rate-352x288" range="207-210" />
         </MediaCodec>
         <MediaCodec name="OMX.qcom.video.decoder.mpeg4" type="video/mp4v-es" update="true">
-            <Limit name="measured-frame-rate-176x144" range="146-146" />
-            <Limit name="measured-frame-rate-480x360" range="145-145" />
+            <Limit name="measured-frame-rate-176x144" range="195-198" />
+            <Limit name="measured-frame-rate-480x360" range="197-199" />
         </MediaCodec>
         <MediaCodec name="OMX.qcom.video.decoder.vp8" type="video/x-vnd.on2.vp8" update="true">
-            <Limit name="measured-frame-rate-320x240" range="337-337" />
-            <Limit name="measured-frame-rate-640x360" range="337-337" />
-            <Limit name="measured-frame-rate-1280x720" range="337-337" />
-            <Limit name="measured-frame-rate-1920x1080" range="248-248" />
+            <Limit name="measured-frame-rate-320x180" range="352-457" />
+            <Limit name="measured-frame-rate-640x360" range="289-305" />
+            <Limit name="measured-frame-rate-1280x720" range="326-397" />
+            <Limit name="measured-frame-rate-1920x1080" range="254-263" />
         </MediaCodec>
         <MediaCodec name="OMX.qcom.video.decoder.vp9" type="video/x-vnd.on2.vp9" update="true">
-            <Limit name="measured-frame-rate-320x240" range="377-377" />
-            <Limit name="measured-frame-rate-640x360" range="323-323" />
-            <Limit name="measured-frame-rate-1280x720" range="262-262" />
-            <Limit name="measured-frame-rate-1920x1080" range="220-220" />
-            <Limit name="measured-frame-rate-3840x2160" range="51-51" />
+            <Limit name="measured-frame-rate-320x180" range="291-329" />
+            <Limit name="measured-frame-rate-640x360" range="284-303" />
+            <Limit name="measured-frame-rate-1280x720" range="301-341" />
+            <Limit name="measured-frame-rate-1920x1080" range="258-281" />
+            <Limit name="measured-frame-rate-3840x2160" range="20-37" />
         </MediaCodec>
         <MediaCodec name="OMX.google.h264.decoder" type="video/avc" update="true">
-            <Limit name="measured-frame-rate-320x240" range="122-122" />
-            <Limit name="measured-frame-rate-720x480" range="68-68" />
-            <Limit name="measured-frame-rate-1280x720" range="32-32" />
-            <Limit name="measured-frame-rate-1920x1080" range="6-10" />
+            <Limit name="measured-frame-rate-320x240" range="116-416" />
+            <Limit name="measured-frame-rate-720x480" range="100-226" />
+            <Limit name="measured-frame-rate-1280x720" range="37-82" />
+            <Limit name="measured-frame-rate-1920x1080" range="16-37" />
         </MediaCodec>
         <MediaCodec name="OMX.google.h263.decoder" type="video/3gpp" update="true">
-            <Limit name="measured-frame-rate-176x144" range="104-279" />
-            <Limit name="measured-frame-rate-352x288" range="200-200" />
+            <Limit name="measured-frame-rate-176x144" range="305-335" />
+            <Limit name="measured-frame-rate-352x288" range="222-257" />
         </MediaCodec>
         <MediaCodec name="OMX.google.hevc.decoder" type="video/hevc" update="true">
-            <Limit name="measured-frame-rate-352x288" range="170-170" />
-            <Limit name="measured-frame-rate-640x360" range="89-89" />
-            <Limit name="measured-frame-rate-720x480" range="73-73" />
-            <Limit name="measured-frame-rate-1280x720" range="32-32" />
-            <Limit name="measured-frame-rate-1920x1080" range="21-21" />
+            <Limit name="measured-frame-rate-352x288" range="169-407" />
+            <Limit name="measured-frame-rate-640x360" range="108-264" />
+            <Limit name="measured-frame-rate-720x480" range="97-237" />
+            <Limit name="measured-frame-rate-1280x720" range="39-108" />
+            <Limit name="measured-frame-rate-1920x1080" range="25-69" />
         </MediaCodec>
         <MediaCodec name="OMX.google.mpeg4.decoder" update="true">
             <Type name="video/mp4v-es">
-                <Limit name="measured-frame-rate-176x144" range="430-450" />
+                <Limit name="measured-frame-rate-176x144" range="350-364" />
             </Type>
         </MediaCodec>
         <MediaCodec name="OMX.google.vp8.decoder" type="video/x-vnd.on2.vp8" update="true">
-            <Limit name="measured-frame-rate-320x240" range="330-381" />
-            <Limit name="measured-frame-rate-640x360" range="139-185" />
-            <Limit name="measured-frame-rate-1280x720" range="22-38" />
-            <Limit name="measured-frame-rate-1920x1080" range="9-18" />
+            <Limit name="measured-frame-rate-320x180" range="391-843" />
+            <Limit name="measured-frame-rate-640x360" range="205-346" />
+            <Limit name="measured-frame-rate-1280x720" range="44-76" />
+            <Limit name="measured-frame-rate-1920x1080" range="18-31" />
         </MediaCodec>
         <MediaCodec name="OMX.google.vp9.decoder" type="video/x-vnd.on2.vp9" update="true">
-            <Limit name="measured-frame-rate-320x240" range="200-230" />
-            <Limit name="measured-frame-rate-640x360" range="81-90" />
-            <Limit name="measured-frame-rate-1280x720" range="32-40" />
-            <Limit name="measured-frame-rate-1920x1080" range="19-23" />
+            <Limit name="measured-frame-rate-320x180" range="300-588" />
+            <Limit name="measured-frame-rate-640x360" range="110-283" />
+            <Limit name="measured-frame-rate-1280x720" range="41-101" />
+            <Limit name="measured-frame-rate-1920x1080" range="27-64" />
         </MediaCodec>
     </Decoders>
 </MediaCodecs>
