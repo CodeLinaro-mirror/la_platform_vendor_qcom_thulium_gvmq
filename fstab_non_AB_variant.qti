@@ -7,6 +7,7 @@
 
 #<src>                                  <mnt_point>       <type>  <mnt_flags and options>                     <fs_mgr_flags>
 
+ /dev/block/vda / ext4 ro,barrier=1,discard wait,verify
  /dev/block/vdb /data ext4 rw,nosuid,nodev,noatime  wait
  /dev/block/vdd /persist ext4 rw,noatime defaults
  /dev/block/vdh /bt_firmware vfat ro,context=u:object_r:bt_firmware_file:s0 defaults

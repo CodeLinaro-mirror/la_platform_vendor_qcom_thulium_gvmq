@@ -224,9 +224,9 @@ PRODUCT_COPY_FILES += \
 
 # dm-verity configuration
 PRODUCT_SUPPORTS_VERITY := true
-PRODUCT_SYSTEM_VERITY_PARTITION := /dev/block/bootdevice/by-name/system
+PRODUCT_SYSTEM_VERITY_PARTITION := /dev/block/vda
 ifeq ($(ENABLE_VENDOR_IMAGE), true)
-PRODUCT_VENDOR_VERITY_PARTITION := /dev/block/bootdevice/by-name/vendor
+PRODUCT_VENDOR_VERITY_PARTITION := /dev/block/vdc
 endif
 
 #FEATURE_OPENGLES_EXTENSION_PACK support string config file
