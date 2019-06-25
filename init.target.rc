@@ -112,6 +112,8 @@ on property:init.svc.media=running
 
 on property:sys.boot_completed=1
     write /sys/kernel/debug/bootkpi/kpi_values "K - USER Android Boot Complete"
+    chmod 0440 /proc/interrupts
+    chmod 0440 /proc/stat
 
 on property:init.svc.surfaceflinger=running
     write /sys/kernel/debug/bootkpi/kpi_values "M - USER SurfaceFlinger Start"
