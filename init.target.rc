@@ -133,7 +133,7 @@ on boot
     insmod /system/lib/modules/DWC_ETH_QOS.ko
 
 #Load WLAN driver
-   insmod /system/lib/modules/qca_cld3_wlan.ko
+   insmod /vendor/lib/modules/qca_cld3_wlan.ko
    setprop wlan.driver.status "ok"
 
 #start camera server as daemon

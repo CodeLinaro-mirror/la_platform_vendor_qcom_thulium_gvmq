@@ -355,6 +355,9 @@ endif
 PRODUCT_PACKAGES += gvmlpmsvc
 PRODUCT_PACKAGES += car_power_daemon
 
+KERNEL_MODULES_INSTALL ?= vendor
+KERNEL_MODULES_OUT := out/target/product/$(PRODUCT_NAME)/$(KERNEL_MODULES_INSTALL)/lib/modules
+
 #Telephony apps
 PRODUCT_PACKAGES += \
     Telecom \
