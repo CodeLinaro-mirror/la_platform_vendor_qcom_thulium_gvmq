@@ -196,3 +196,6 @@ ro.qti.sensors.mot_detect=false
 
 #property to enable SSR
 persist.sys.ssr.restart_level=AR6320
+
+# Enable car power manager for LPM(LowPowerMode)
+persist.car.lpm=true

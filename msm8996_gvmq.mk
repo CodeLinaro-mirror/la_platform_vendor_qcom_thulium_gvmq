@@ -34,6 +34,8 @@ BOARD_FRP_PARTITION_NAME :=frp
 
 TARGET_KERNEL_VERSION := 4.4
 
+ENABLE_CAR_POWER_MANAGER := true
+
 #QTIC flag
 -include $(QCPATH)/common/config/qtic-config.mk
 
@@ -353,7 +355,6 @@ PRODUCT_PACKAGES_DEBUG += bootctl
 endif
 
 PRODUCT_PACKAGES += gvmlpmsvc
-PRODUCT_PACKAGES += car_power_daemon
 
 KERNEL_MODULES_INSTALL ?= vendor
 KERNEL_MODULES_OUT := out/target/product/$(PRODUCT_NAME)/$(KERNEL_MODULES_INSTALL)/lib/modules
