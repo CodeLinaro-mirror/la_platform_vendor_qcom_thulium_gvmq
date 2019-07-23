@@ -351,8 +351,6 @@ PRODUCT_PACKAGES += update_engine \
 PRODUCT_PACKAGES_DEBUG += bootctl
 endif
 
-PRODUCT_PACKAGES += gvmlpmsvc
-
 KERNEL_MODULES_INSTALL ?= vendor
 KERNEL_MODULES_OUT := out/target/product/$(PRODUCT_NAME)/$(KERNEL_MODULES_INSTALL)/lib/modules
 
