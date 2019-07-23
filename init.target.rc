@@ -142,14 +142,6 @@ service qcamerasvr /system/vendor/bin/mm-qcamera-daemon
     user camera
     group camera system inet input graphics
 
-service gvmlpmsvc /system/vendor/bin/gvmlpmsvc
-    user root
-    group root
-    disabled
-
-on property:sys.boot_completed=1
-    start gvmlpmsvc
-
 service carpowerd /system/vendor/bin/car_power_daemon
     user root
     group root system inet
