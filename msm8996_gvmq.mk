@@ -62,6 +62,7 @@ endif  #TARGET_ENABLE_QC_AV_ENHANCEMENTS
 
 PRODUCT_COPY_FILES += device/qcom/msm8996_gvmq/whitelistedapps.xml:system/etc/whitelistedapps.xml \
                       device/qcom/msm8996_gvmq/gamedwhitelist.xml:system/etc/gamedwhitelist.xml
+PRODUCT_COPY_FILES += device/qcom/msm8996_gvmq/ipconfig.txt:$(TARGET_COPY_OUT_VENDOR)/etc/ipconfig.txt
 
 USE_CAMERA_V4L2_AUTO_HAL := true
 

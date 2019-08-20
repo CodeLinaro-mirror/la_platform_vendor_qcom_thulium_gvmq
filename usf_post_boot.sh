@@ -28,15 +28,6 @@
 #
 #
 
-# Adjust captive_portal_server
-/system/bin/cmd settings put global captive_portal_use_https 0
-/system/bin/cmd settings put global captive_portal_http_url http://developer.google.cn/generate_204
-
-# Setup GVM ip got from command line
-gvmip=`/system/bin/cat /proc/cmdline | /system/bin/sed -e 's/^.*gvmip=//' -e 's/ .*$//'`
-/system/bin/ifconfig eth0 $gvmip netmask 255.255.255.0
-/system/bin/ifconfig eth0 up
-/system/bin/ip rule add from all lookup main
 
 if [ -d /sys/class/net/eth0 ]; then
 	msb=`ifconfig eth0 | grep "inet6" | cut -f2 -d :`
